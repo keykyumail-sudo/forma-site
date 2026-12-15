@@ -1,7 +1,7 @@
 # Forma Site — Design System (DESIGN.md)
 
 ## Visual World & Authority
-`forma-site` inherits the established visual identity of **Forma 2.1.2** (`D:\antigravity\educatiom`): calm, light-first Apple/Cupertino editorial clarity with a single cobalt brand accent and an OLED dark mode toggle.
+`forma-site` inherits the established visual identity of **Forma 2.3.0** (`D:\antigravity\educatiom`): calm, light-first Apple/Cupertino editorial clarity with a single cobalt brand accent and an OLED dark mode toggle.
 
 - **Mode:** Persuade (minimalist product showcase, verified downloads, and PC/Mobile web-access hub).
 - **Elevation discipline:** Single elevation per element — flat white surfaces (`#ffffff` / `#141416`) separated from the ground (`#f2f2f7` / `#000000`) with zero nested cards and zero ghost borders; soft offset drop shadows are reserved strictly for the real floating product screenshots in the hero showcase.

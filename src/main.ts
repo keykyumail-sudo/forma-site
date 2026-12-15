@@ -149,7 +149,7 @@ function buildApp(): void {
   const themeBtn = el("button", "theme-toggle");
   themeBtn.type = "button";
   const phoneShot = el("img");
-  phoneShot.alt = "Интерфейс Forma 2.1.2 на экране телефона";
+  phoneShot.alt = `Интерфейс Forma ${FORMA_CONFIG.version} на экране телефона`;
 
   function syncThemeUi(): void {
     themeBtn.setAttribute(
@@ -184,7 +184,7 @@ function buildApp(): void {
   const lead = el(
     "p",
     "hero-lead",
-    `Forma ${FORMA_CONFIG.version} — ${FORMA_CONFIG.lessonsCount} практических урока на русском со встроенным техническим английским. Работает локально на Windows и Android без интернета или в облачной веб-версии с шифрованием профиля.`,
+    `Forma ${FORMA_CONFIG.version} — ${ruLessons(FORMA_CONFIG.lessonsCount)} на русском по ИИ-агентам, генерации видео в Академии Flow и коду со встроенным техническим английским. Работает локально на Windows и Android без интернета или в облачной веб-версии с шифрованием профиля.`,
   );
 
   const heroActions = el("div", "hero-actions");
@@ -240,7 +240,7 @@ function buildApp(): void {
   const desktopShot = el("img");
   desktopShot.src = "./media/desktop-light.png";
   desktopShot.alt =
-    "Главный экран Forma 2.1.2 на компьютере: персональный маршрут, карта навыков и слово из урока";
+    `Главный экран Forma ${FORMA_CONFIG.version} на компьютере: персональный маршрут, карта навыков и слово из урока`;
   desktopFrame.appendChild(desktopShot);
 
   const phoneFrame = el("div", "stage-phone");
@@ -250,7 +250,7 @@ function buildApp(): void {
   const stageCaption = el(
     "p",
     "stage-caption",
-    "Настоящие экраны Forma 2.1.2 на ПК и телефоне — маршрут, карта навыков и переключение в OLED-тёмную тему.",
+    `Настоящие экраны Forma ${FORMA_CONFIG.version} на ПК и телефоне — маршрут, 7 направлений с Академией Flow и OLED-тёмная тема.`,
   );
 
   heroWrap.append(heroHead, stage, stageCaption);
@@ -262,12 +262,12 @@ function buildApp(): void {
   const aboutWrap = el("div", "wrap about-grid");
 
   const aboutCopy = el("div", "about-copy");
-  aboutCopy.append(
+    aboutCopy.append(
     el("h2", undefined, "Что внутри программы"),
     el(
       "p",
       undefined,
-      `Программа выстроена от простого действия к самостоятельным проектам: ${FORMA_CONFIG.lessonsCount} урока и ${FORMA_CONFIG.stepsCount} интерактивных шагов без воды и навязчивой геймификации. Сначала пробуешь решить задачу сам, затем проверяешь разбор и закрепляешь английский термин из документации.`,
+      `Программа выстроена от простого действия к самостоятельным проектам: ${ruLessons(FORMA_CONFIG.lessonsCount)} и ${FORMA_CONFIG.stepsCount} интерактивных шагов без воды и навязчивой геймификации. Сначала пробуешь решить задачу сам, затем проверяешь разбор и закрепляешь английский термин из документации.`,
     ),
   );
 
@@ -413,7 +413,7 @@ function buildApp(): void {
   const apkSteps = el("ol", "steps-list");
   for (const [leadStep, rest] of [
     ["Установи Forma.apk", " — подпись сохранена, старую версию удалять не нужно."],
-    ["Учись полностью офлайн", " со всеми 83 уроками и заметками на устройстве."],
+    ["Учись полностью офлайн", ` со всеми ${FORMA_CONFIG.lessonsCount} уроками, Академией Flow и заметками на устройстве.`],
     ["Нужно облако на телефоне?", " Открой веб-версию ниже — APK синхронизируется только с ПК по локальной сети."],
   ]) {
     const li = el("li");

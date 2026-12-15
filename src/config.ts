@@ -4,11 +4,11 @@
  * и пересобери витрину (npm run build).
  */
 export const FORMA_CONFIG = {
-  version: "2.1.3",
+  version: "2.3.0",
   releaseDate: "15 декабря 2026",
-  lessonsCount: 83,
-  stepsCount: 267,
-  tracksCount: 6,
+  lessonsCount: 93,
+  stepsCount: 297,
+  tracksCount: 7,
 
   /**
    * URL облачной веб-версии Forma (отдельный Render Web Service origin).
@@ -24,21 +24,21 @@ export const FORMA_CONFIG = {
   downloads: {
     windows: {
       fileName: "Forma-Windows.zip",
-      sizeLabel: "46,46 МБ",
+      sizeLabel: "46,50 МБ",
       requirements: "Windows 10 / 11 (64-bit) · портативный архив",
       url: "https://github.com/keykyumail-sudo/forma-site/releases/latest/download/Forma-Windows.zip",
       sha256:
-        "0D87DA789ECD3D5D1A366413054BF5693C018D4EFA92F22338297A6FDE8E137E",
+        "600EA676294EFE4E7C8428F6B971FA9396DD26711251A64F4CCBBB1B86A4F09B",
       verifyCmd:
         "Get-FileHash -Path .\\Forma-Windows.zip -Algorithm SHA256",
     },
     android: {
       fileName: "Forma.apk",
-      sizeLabel: "370 КБ",
-      requirements: "Android 8.0+ (API 26–35) · versionCode 6 · офлайн + обновления в приложении",
+      sizeLabel: "402 КБ",
+      requirements: "Android 8.0+ (API 26–35) · versionCode 8 · офлайн + YouTube внутри",
       url: "https://github.com/keykyumail-sudo/forma-site/releases/latest/download/Forma.apk",
       sha256:
-        "5C28037652B357DB8B0E091CDCD52AADAD9881102270E49BE487EC9AC2A9DB1A",
+        "C82E693D0A7883C69B2F0A591DA8EBEC28E4689265A9CFE0019B426BF050569A",
       verifyCmd: "sha256sum Forma.apk",
     },
   },
@@ -80,6 +80,11 @@ export const SYLLABUS_TRACKS = [
     name: "Диалог",
     count: 11,
     summary: "Рабочий английский для документации, задач и обсуждения правок.",
+  },
+  {
+    name: "Академия Flow",
+    count: 10,
+    summary: "Генерация ИИ-видео в Google Flow и Veo: кадр, свет, Ingredients, SceneBuilder и звук.",
   },
 ] as const;
 

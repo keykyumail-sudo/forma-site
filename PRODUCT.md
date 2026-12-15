@@ -1,10 +1,10 @@
 # Forma — Product Truth (PRODUCT.md)
 
 ## What Forma Is
-Forma (v2.1.2) is a local-first Russian-language learning workshop for AI agents, agent harnesses, coding fundamentals, developer tools, hands-on practice, and technical English.
+Forma (v2.3.0) is a local-first Russian-language learning workshop for AI agents, agent harnesses, coding fundamentals, developer tools, hands-on practice, technical English, and AI video generation (Google Flow & Veo).
 
-- **Curriculum:** 83 structured lessons across 6 tracks (Агенты, Харнессы, Код, Инструменты, Практика, Диалог), 267 interactive steps, built-in technical English vocabulary & voice playback inside every lesson, topic map, LocalNotes ZIP import, and offline Service Worker cache.
-- **Distribution:** Runs locally on Windows (`Forma-Windows.zip`, 48.55 MB, self-contained portable Node + SQLite + `Forma.cmd`), offline on Android (`Forma.apk`, 378 KB, `versionCode 5`, with optional local PC sync), and in the cloud via browser/PWA (Render Free + Neon PostgreSQL on a separate origin).
+- **Curriculum:** 93 structured lessons across 7 tracks (Агенты, Харнессы, Код, Инструменты, Практика, Диалог, Академия Flow), 297 interactive steps, visual arrow walkthroughs, 33 curated beginner videos with auto Russian subtitles, optional NotebookLM/Flow export & BYOK AI mode, built-in technical English vocabulary & voice playback, topic map, LocalNotes ZIP import, and offline Service Worker cache.
+- **Distribution:** Runs locally on Windows (`Forma-Windows.zip`, self-contained portable Node + SQLite + `Forma.cmd`), offline on Android (`Forma.apk`, `versionCode 8`, with optional local PC sync), and in the cloud via browser/PWA (Render Free + Neon PostgreSQL on a separate origin with optional free Google OAuth 2.0 Sign-In).
 - **Privacy & Security:** Zero ads, zero tracking, AES-256-GCM encryption at rest (`FORMA_SERVER_KEY` / `server.key`), TOTP 2FA, one-time recovery codes, `__Host-` `SameSite=Strict` cookies, and SHA-256 verifiable installers.
 
 ## Role of `forma-site`
