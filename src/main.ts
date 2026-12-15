@@ -250,7 +250,7 @@ function buildApp(): void {
   const stageCaption = el(
     "p",
     "stage-caption",
-    `Настоящие экраны Forma ${FORMA_CONFIG.version} на ПК и телефоне — маршрут, 7 направлений с Академией Flow и OLED-тёмная тема.`,
+    `Настоящие экраны Forma ${FORMA_CONFIG.version} на ПК и телефоне — маршрут, 8 направлений для вайбкодеров, экранное время и OLED-тёмная тема.`,
   );
 
   heroWrap.append(heroHead, stage, stageCaption);

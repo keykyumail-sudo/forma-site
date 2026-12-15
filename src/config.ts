@@ -4,11 +4,11 @@
  * и пересобери витрину (npm run build).
  */
 export const FORMA_CONFIG = {
-  version: "2.4.0",
+  version: "3.0.0",
   releaseDate: "15 декабря 2026",
-  lessonsCount: 93,
-  stepsCount: 297,
-  tracksCount: 7,
+  lessonsCount: 103,
+  stepsCount: 327,
+  tracksCount: 8,
 
   /**
    * URL облачной веб-версии Forma (отдельный Render Web Service origin).
@@ -24,21 +24,21 @@ export const FORMA_CONFIG = {
   downloads: {
     windows: {
       fileName: "Forma-Windows.zip",
-      sizeLabel: "46,51 МБ",
-      requirements: "Windows 10 / 11 (64-bit) · портативный архив + Обновить.cmd",
+      sizeLabel: "55,51 МБ",
+      requirements: "Windows 10 / 11 (64-bit) · портативный архив + Обновить.cmd + автозахват скриншотов",
       url: "https://github.com/keykyumail-sudo/forma-site/releases/latest/download/Forma-Windows.zip",
       sha256:
-        "7A096FE4C5D894A8CBA2CD206D0B138402620C4C1DCFABF4EFBABD229898E631",
+        "35E159A9874F54BD3A6AED16B071FD48FFC5BF5489CAA39FBFF41BE39CE7565E",
       verifyCmd:
         "Get-FileHash -Path .\\Forma-Windows.zip -Algorithm SHA256",
     },
     android: {
       fileName: "Forma.apk",
-      sizeLabel: "410 КБ",
-      requirements: "Android 8.0+ (API 26–35) · versionCode 9 · YouTube, Google Flow и обновление APK",
+      sizeLabel: "1,03 МБ",
+      requirements: "Android 8.0+ (API 26–35) · versionCode 10 · виджет One UI, DOCX/PDF, Flow и Share",
       url: "https://github.com/keykyumail-sudo/forma-site/releases/latest/download/Forma.apk",
       sha256:
-        "5951947DEB6906C86EEF4D8104973907E5184442D8B27D69C7B403E60E21F44D",
+        "8EF0447C5C54AC69F009B96E2A3F55FB44A875E5150AAF7C6FD4535C1B4370B4",
       verifyCmd: "sha256sum Forma.apk",
     },
   },
@@ -57,14 +57,14 @@ export const SYLLABUS_TRACKS = [
     summary: "Постановка задач, контекст, проверка результата и делегирование.",
   },
   {
-    name: "Харнессы",
+    name: "Харнессы и MCP",
     count: 10,
-    summary: "Инструменты агента, права доступа, хуки и предсказуемый цикл.",
+    summary: "Инструменты агента, права доступа, Skills, правила и MCP.",
   },
   {
-    name: "Код",
+    name: "Архитектура",
     count: 24,
-    summary: "Чтение реального кода, типы, состояние, события и сетевые запросы.",
+    summary: "Суть под капотом для вайбкодера: UI, данные, API и проверка ИИ.",
   },
   {
     name: "Инструменты",
@@ -85,6 +85,11 @@ export const SYLLABUS_TRACKS = [
     name: "Академия Flow",
     count: 10,
     summary: "Генерация ИИ-видео в Google Flow и Veo: кадр, свет, Ingredients, SceneBuilder и звук.",
+  },
+  {
+    name: "Вайбкодинг",
+    count: 10,
+    summary: "От идеи к продукту: спецификации, AGENTS.md, Skills, Hooks, MCP, API и деплой.",
   },
 ] as const;
 
