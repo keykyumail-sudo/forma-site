@@ -4,7 +4,7 @@
  * и пересобери витрину (npm run build).
  */
 export const FORMA_CONFIG = {
-  version: "2.1.2",
+  version: "2.1.3",
   releaseDate: "15 декабря 2026",
   lessonsCount: 83,
   stepsCount: 267,
@@ -24,21 +24,21 @@ export const FORMA_CONFIG = {
   downloads: {
     windows: {
       fileName: "Forma-Windows.zip",
-      sizeLabel: "48,55 МБ",
+      sizeLabel: "46,46 МБ",
       requirements: "Windows 10 / 11 (64-bit) · портативный архив",
-      url: "https://github.com/keykyumail-sudo/forma-site/releases/download/v2.1.2/Forma-Windows.zip",
+      url: "https://github.com/keykyumail-sudo/forma-site/releases/latest/download/Forma-Windows.zip",
       sha256:
-        "06E29C619B0D30B99A2878A33F4F16805863CD496DD7C99A2DC9C6C603443550",
+        "0D87DA789ECD3D5D1A366413054BF5693C018D4EFA92F22338297A6FDE8E137E",
       verifyCmd:
         "Get-FileHash -Path .\\Forma-Windows.zip -Algorithm SHA256",
     },
     android: {
       fileName: "Forma.apk",
-      sizeLabel: "378 КБ",
-      requirements: "Android 8.0+ (API 26–35) · versionCode 5 · офлайн",
-      url: "https://github.com/keykyumail-sudo/forma-site/releases/download/v2.1.2/Forma.apk",
+      sizeLabel: "370 КБ",
+      requirements: "Android 8.0+ (API 26–35) · versionCode 6 · офлайн + обновления в приложении",
+      url: "https://github.com/keykyumail-sudo/forma-site/releases/latest/download/Forma.apk",
       sha256:
-        "37CF1D1F2A5F4DF47C4D199535D30CAA05026F6EC52C28C91CAE0BDBA10D3B23",
+        "5C28037652B357DB8B0E091CDCD52AADAD9881102270E49BE487EC9AC2A9DB1A",
       verifyCmd: "sha256sum Forma.apk",
     },
   },
